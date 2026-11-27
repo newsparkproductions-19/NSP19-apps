@@ -2,9 +2,11 @@
 # https://gitlab.com/fdroid/fdroiddata and open a merge request (see PUBLISHING.md).
 AntiFeatures:
   NonFreeAssets:
-    en-US: Some learning content comes from sources whose licence is not yet confirmed (see CONTENT_SOURCES.md).
+    en-US: Some learning content comes from sources whose licence is not yet confirmed
+      (see CONTENT_SOURCES.md).
 Categories:
   - Science & Education
+  - Translation & Dictionary
 License: GPL-3.0-only
 AuthorName: New Spark Productions
 WebSite: https://github.com/newsparkproductions-19/lingua-roots
@@ -20,7 +22,7 @@ Repo: https://github.com/newsparkproductions-19/lingua-roots.git
 Builds:
   - versionName: 0.0.1
     versionCode: 1
-    commit: v0.0.1
+    commit: 992e866c7e3794d2267a2b32d6c94f4743dbfb76
     subdir: app
     gradle:
       - yes
