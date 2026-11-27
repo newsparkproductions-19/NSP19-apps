@@ -1,0 +1,4 @@
+<resources>
+    <!-- Launcher icon background. Change with branding. -->
+    <color name="ic_launcher_background">#B5532E</color>
+</resources>

@@ -1,0 +1,6 @@
+First release (0.0.1).
+• 59 African languages, about 31,800 words and phrases in 2,426 lessons.
+• Letters-and-sounds lesson for every language.
+• Swipe cards, then practice: choose the meaning, match pairs, build the sentence.
+• Works offline; no account, ads, tracking or permissions.
+• Each language loads only when you open it, keeping memory use low.

@@ -1,0 +1,387 @@
+{
+  "packId": "sample",
+  "version": 1,
+  "isSample": true,
+  "languages": [
+    {
+      "code": "kik",
+      "englishName": "Kikuyu",
+      "nativeName": "Gĩkũyũ",
+      "direction": "ltr",
+      "varieties": [],
+      "enabled": true
+    },
+    {
+      "code": "sample-a",
+      "englishName": "Sample Language A",
+      "nativeName": "[Name in the language itself]",
+      "direction": "ltr",
+      "varieties": [
+        {
+          "id": "sample-a-v1",
+          "name": "[Variety 1]"
+        },
+        {
+          "id": "sample-a-v2",
+          "name": "[Variety 2]"
+        }
+      ]
+    },
+    {
+      "code": "sample-b",
+      "englishName": "Sample Language B",
+      "nativeName": "[Name in the language itself]",
+      "direction": "ltr",
+      "varieties": []
+    }
+  ],
+  "courses": [
+    {
+      "id": "sample-a-c1",
+      "languageCode": "sample-a",
+      "title": "[Course title]",
+      "description": "[Course description]",
+      "status": "draft",
+      "units": [
+        {
+          "id": "sample-a-u1",
+          "title": "Unit 1: [Topic]",
+          "lessons": [
+            {
+              "id": "sa-l1",
+              "title": "Lesson 1: [Topic]",
+              "objective": "[Short learning objective]",
+              "estimatedMinutes": 5,
+              "status": "draft",
+              "entries": [
+                {
+                  "id": "sa-l1-e1",
+                  "term": "[Reviewed term 1]",
+                  "meanings": [
+                    "[Verified meaning 1]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ],
+                  "partOfSpeech": "[part of speech]",
+                  "example": "[Verified example sentence]",
+                  "exampleTranslation": "[Verified translation]",
+                  "usageNote": "[Usage or register note]",
+                  "variants": [
+                    "[Spelling variant]"
+                  ]
+                },
+                {
+                  "id": "sa-l1-e2",
+                  "term": "[Reviewed term 2]",
+                  "meanings": [
+                    "[Verified meaning 2]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                },
+                {
+                  "id": "sa-l1-e3",
+                  "term": "[Reviewed term 3]",
+                  "meanings": [
+                    "[Verified meaning 3]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                },
+                {
+                  "id": "sa-l1-e4",
+                  "term": "[Reviewed term 4]",
+                  "meanings": [
+                    "[Verified meaning 4]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "title": "[Source title]",
+                  "locator": "[page number or timestamp]"
+                }
+              ]
+            },
+            {
+              "id": "sa-l2",
+              "title": "Lesson 2: [Topic]",
+              "objective": "[Short learning objective]",
+              "estimatedMinutes": 5,
+              "status": "draft",
+              "entries": [
+                {
+                  "id": "sa-l2-e5",
+                  "term": "[Reviewed term 5]",
+                  "meanings": [
+                    "[Verified meaning 5]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ],
+                  "partOfSpeech": "[part of speech]",
+                  "example": "[Verified example sentence]",
+                  "exampleTranslation": "[Verified translation]",
+                  "usageNote": "[Usage or register note]",
+                  "variants": [
+                    "[Spelling variant]"
+                  ]
+                },
+                {
+                  "id": "sa-l2-e6",
+                  "term": "[Reviewed term 6]",
+                  "meanings": [
+                    "[Verified meaning 6]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                },
+                {
+                  "id": "sa-l2-e7",
+                  "term": "[Reviewed term 7]",
+                  "meanings": [
+                    "[Verified meaning 7]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                },
+                {
+                  "id": "sa-l2-e8",
+                  "term": "[Reviewed term 8]",
+                  "meanings": [
+                    "[Verified meaning 8]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "title": "[Source title]",
+                  "locator": "[page number or timestamp]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sample-a-u2",
+          "title": "Unit 2: [Topic]",
+          "lessons": [
+            {
+              "id": "sa-l3",
+              "title": "Lesson 3: [Topic]",
+              "objective": "[Short learning objective]",
+              "estimatedMinutes": 5,
+              "status": "draft",
+              "entries": [
+                {
+                  "id": "sa-l3-e9",
+                  "term": "[Reviewed term 9]",
+                  "meanings": [
+                    "[Verified meaning 9]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ],
+                  "partOfSpeech": "[part of speech]",
+                  "example": "[Verified example sentence]",
+                  "exampleTranslation": "[Verified translation]",
+                  "usageNote": "[Usage or register note]",
+                  "variants": [
+                    "[Spelling variant]"
+                  ]
+                },
+                {
+                  "id": "sa-l3-e10",
+                  "term": "[Reviewed term 10]",
+                  "meanings": [
+                    "[Verified meaning 10]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                },
+                {
+                  "id": "sa-l3-e11",
+                  "term": "[Reviewed term 11]",
+                  "meanings": [
+                    "[Verified meaning 11]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                },
+                {
+                  "id": "sa-l3-e12",
+                  "term": "[Reviewed term 12]",
+                  "meanings": [
+                    "[Verified meaning 12]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "title": "[Source title]",
+                  "locator": "[page number or timestamp]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-b-c1",
+      "languageCode": "sample-b",
+      "title": "[Course title]",
+      "status": "draft",
+      "units": [
+        {
+          "id": "sample-b-u1",
+          "title": "Unit 1: [Topic]",
+          "lessons": [
+            {
+              "id": "sb-l1",
+              "title": "Lesson 1: [Topic]",
+              "objective": "[Short learning objective]",
+              "estimatedMinutes": 5,
+              "status": "draft",
+              "entries": [
+                {
+                  "id": "sb-l1-e1",
+                  "term": "[Reviewed term 1]",
+                  "meanings": [
+                    "[Verified meaning 1]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ],
+                  "partOfSpeech": "[part of speech]",
+                  "example": "[Verified example sentence]",
+                  "exampleTranslation": "[Verified translation]",
+                  "usageNote": "[Usage or register note]",
+                  "variants": [
+                    "[Spelling variant]"
+                  ]
+                },
+                {
+                  "id": "sb-l1-e2",
+                  "term": "[Reviewed term 2]",
+                  "meanings": [
+                    "[Verified meaning 2]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                },
+                {
+                  "id": "sb-l1-e3",
+                  "term": "[Reviewed term 3]",
+                  "meanings": [
+                    "[Verified meaning 3]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                },
+                {
+                  "id": "sb-l1-e4",
+                  "term": "[Reviewed term 4]",
+                  "meanings": [
+                    "[Verified meaning 4]"
+                  ],
+                  "status": "draft",
+                  "sources": [
+                    {
+                      "title": "[Source title]",
+                      "locator": "[page number or timestamp]"
+                    }
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "title": "[Source title]",
+                  "locator": "[page number or timestamp]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

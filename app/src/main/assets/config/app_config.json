@@ -1,0 +1,1074 @@
+{
+  "configVersion": 1,
+  "displayName": "Lingua Roots",
+  "shortDescription": {
+    "en": "Short lessons in African languages, built from curated and reviewed sources.",
+    "sw": "Masomo mafupi ya lugha za Kiafrika, yaliyotokana na vyanzo vilivyochaguliwa na kukaguliwa."
+  },
+  "theme": {
+    "fontFamily": "default",
+    "light": {
+      "primary": "#B5532E",
+      "onPrimary": "#FFFFFF",
+      "secondary": "#3E7C59",
+      "onSecondary": "#FFFFFF",
+      "background": "#FFF8F3",
+      "onBackground": "#2A211C",
+      "surface": "#FFFFFF",
+      "onSurface": "#2A211C",
+      "surfaceVariant": "#F3E6DC",
+      "onSurfaceVariant": "#5A4A40",
+      "error": "#B3261E",
+      "success": "#2E7D32"
+    },
+    "dark": {
+      "primary": "#F0A47E",
+      "onPrimary": "#4A1A05",
+      "secondary": "#8FD0A8",
+      "onSecondary": "#0B3A21",
+      "background": "#1C1714",
+      "onBackground": "#EFE2D9",
+      "surface": "#26201C",
+      "onSurface": "#EFE2D9",
+      "surfaceVariant": "#3A302A",
+      "onSurfaceVariant": "#D4C3B8",
+      "error": "#F2B8B5",
+      "success": "#81C784"
+    }
+  },
+  "levels": [
+    {
+      "en": "New to this language",
+      "sw": "Mgeni kabisa katika lugha hii"
+    },
+    {
+      "en": "I know a few words",
+      "sw": "Najua maneno machache"
+    },
+    {
+      "en": "I can hold a simple conversation",
+      "sw": "Naweza kufanya mazungumzo rahisi"
+    }
+  ],
+  "dailyGoalOptions": [
+    1,
+    2,
+    3
+  ],
+  "feedbackCategories": [
+    {
+      "id": "review",
+      "allowsRating": true,
+      "label": {
+        "en": "Review the app or a course",
+        "sw": "Tathmini programu au kozi"
+      },
+      "help": {
+        "en": "Tell us what works and what doesn't.",
+        "sw": "Tuambie kinachofanya kazi na kisichofanya kazi."
+      }
+    },
+    {
+      "id": "comment",
+      "label": {
+        "en": "Comment on a lesson or word",
+        "sw": "Toa maoni kuhusu somo au neno"
+      }
+    },
+    {
+      "id": "question",
+      "label": {
+        "en": "Ask about a meaning, spelling or usage",
+        "sw": "Uliza kuhusu maana, tahajia au matumizi"
+      }
+    },
+    {
+      "id": "correction",
+      "label": {
+        "en": "Suggest a correction",
+        "sw": "Pendekeza marekebisho"
+      },
+      "help": {
+        "en": "Corrections are checked by a reviewer before anything changes.",
+        "sw": "Marekebisho hukaguliwa na mkaguzi kabla ya kubadilisha chochote."
+      }
+    },
+    {
+      "id": "technical",
+      "label": {
+        "en": "Report a technical problem",
+        "sw": "Ripoti tatizo la kiufundi"
+      },
+      "help": {
+        "en": "For example display, playback or download problems.",
+        "sw": "Kwa mfano matatizo ya kuonyesha, kucheza au kupakua."
+      }
+    },
+    {
+      "id": "contribution",
+      "label": {
+        "en": "Contribute a source or content",
+        "sw": "Changia chanzo au maudhui"
+      },
+      "help": {
+        "en": "Tell us about a book, recording or article we could use, and whether it may be shared.",
+        "sw": "Tuambie kuhusu kitabu, rekodi au makala tunayoweza kutumia, na kama inaruhusiwa kushirikiwa."
+      }
+    }
+  ],
+  "texts": {
+    "about": {
+      "en": "[About text — to be written by the product team.] Lingua Roots helps learners study African languages through short lessons based on curated sources.",
+      "sw": "[Maandishi ya 'Kuhusu' — yataandikwa na timu.] Lingua Roots huwasaidia wanafunzi kujifunza lugha za Kiafrika kupitia masomo mafupi yanayotokana na vyanzo vilivyochaguliwa."
+    },
+    "privacy": {
+      "en": "[Privacy text — placeholder.] This version stores your choices, progress, saved words and feedback only on this phone. Nothing is sent anywhere. Uninstalling the app deletes this data.",
+      "sw": "[Maandishi ya faragha — kishikilia nafasi.] Toleo hili huhifadhi chaguo zako, maendeleo, maneno uliyohifadhi na maoni kwenye simu hii pekee. Hakuna kinachotumwa popote. Kuondoa programu kunafuta data hii."
+    },
+    "attribution": {
+      "en": "[Attribution text — placeholder.] Every lesson lists the sources it is based on. Source credits will appear here when real content is added.",
+      "sw": "[Maandishi ya utambuzi — kishikilia nafasi.] Kila somo linaorodhesha vyanzo vyake. Shukrani kwa vyanzo zitaonekana hapa maudhui halisi yatakapoongezwa."
+    },
+    "guidelines": {
+      "en": "[Community guidelines — placeholder.] Be respectful. Don't share personal information. Disagreements about meanings are welcome and are checked by reviewers.",
+      "sw": "[Miongozo ya jumuiya — kishikilia nafasi.] Kuwa na heshima. Usishiriki taarifa binafsi. Tofauti za maoni kuhusu maana zinakaribishwa na hukaguliwa na wakaguzi."
+    }
+  },
+  "features": {
+    "audio": false,
+    "notifications": false,
+    "accounts": false,
+    "communityPosts": false,
+    "contributorUploads": false,
+    "secondReview": false,
+    "profile": true,
+    "flashOnCorrect": true,
+    "emailFeedback": true,
+    "userColours": true,
+    "notes": true,
+    "headerLogo": true,
+    "pronunciationGuide": true,
+    "sentenceBuilder": true,
+    "articles": true
+  },
+  "contactEmail": "nsp2019@protonmail.com",
+  "avatarEmojis": [
+    "🌱",
+    "🦁",
+    "🐘",
+    "🦒",
+    "🌍",
+    "📚",
+    "☀️",
+    "🥁"
+  ],
+  "avatarColors": [
+    "#B5532E",
+    "#3E7C59",
+    "#2F5D8A",
+    "#8A4F9E",
+    "#C28A1E",
+    "#5A4A40"
+  ],
+  "accentPresets": [
+    {
+      "name": {
+        "en": "Terracotta",
+        "sw": "Udongo"
+      },
+      "light": "#B5532E",
+      "dark": "#F0A47E"
+    },
+    {
+      "name": {
+        "en": "Forest",
+        "sw": "Msitu"
+      },
+      "light": "#2E6B4A",
+      "dark": "#8FD0A8"
+    },
+    {
+      "name": {
+        "en": "Lake",
+        "sw": "Ziwa"
+      },
+      "light": "#245E8F",
+      "dark": "#9CC8F0"
+    },
+    {
+      "name": {
+        "en": "Sunset",
+        "sw": "Machweo"
+      },
+      "light": "#9A3B6B",
+      "dark": "#F0A2C8"
+    },
+    {
+      "name": {
+        "en": "Savanna",
+        "sw": "Nyika"
+      },
+      "light": "#8A6212",
+      "dark": "#E8C477"
+    },
+    {
+      "name": {
+        "en": "Charcoal",
+        "sw": "Mkaa"
+      },
+      "light": "#3D3D3D",
+      "dark": "#D0D0D0"
+    }
+  ],
+  "regions": [
+    {
+      "id": "east",
+      "label": {
+        "en": "East Africa",
+        "sw": "Afrika Mashariki"
+      }
+    },
+    {
+      "id": "west",
+      "label": {
+        "en": "West Africa",
+        "sw": "Afrika Magharibi"
+      }
+    },
+    {
+      "id": "central",
+      "label": {
+        "en": "Central Africa",
+        "sw": "Afrika ya Kati"
+      }
+    },
+    {
+      "id": "south",
+      "label": {
+        "en": "South Africa",
+        "sw": "Afrika Kusini"
+      }
+    },
+    {
+      "id": "north",
+      "label": {
+        "en": "North Africa",
+        "sw": "Afrika Kaskazini"
+      }
+    }
+  ],
+  "themes": [
+    {
+      "id": "greetings",
+      "label": {
+        "en": "Greetings and courtesy",
+        "sw": "Salamu na adabu"
+      }
+    },
+    {
+      "id": "introductions",
+      "label": {
+        "en": "Introductions",
+        "sw": "Kujitambulisha"
+      }
+    },
+    {
+      "id": "family",
+      "label": {
+        "en": "Family",
+        "sw": "Familia"
+      }
+    },
+    {
+      "id": "food",
+      "label": {
+        "en": "Food and drink",
+        "sw": "Chakula na vinywaji"
+      }
+    },
+    {
+      "id": "numbers",
+      "label": {
+        "en": "Numbers",
+        "sw": "Namba"
+      }
+    },
+    {
+      "id": "shopping",
+      "label": {
+        "en": "Money and shopping",
+        "sw": "Pesa na manunuzi"
+      }
+    },
+    {
+      "id": "time",
+      "label": {
+        "en": "Time and dates",
+        "sw": "Muda na tarehe"
+      }
+    },
+    {
+      "id": "work",
+      "label": {
+        "en": "Work and daily life",
+        "sw": "Kazi na maisha ya kila siku"
+      }
+    },
+    {
+      "id": "places",
+      "label": {
+        "en": "Places and directions",
+        "sw": "Mahali na maelekezo"
+      }
+    },
+    {
+      "id": "travel",
+      "label": {
+        "en": "Travel",
+        "sw": "Usafiri"
+      }
+    },
+    {
+      "id": "weather",
+      "label": {
+        "en": "Weather and seasons",
+        "sw": "Hali ya hewa na majira"
+      }
+    },
+    {
+      "id": "clothes",
+      "label": {
+        "en": "Clothes and colours",
+        "sw": "Nguo na rangi"
+      }
+    },
+    {
+      "id": "health",
+      "label": {
+        "en": "Body and health",
+        "sw": "Mwili na afya"
+      }
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Home",
+        "sw": "Nyumbani"
+      }
+    },
+    {
+      "id": "school",
+      "label": {
+        "en": "School",
+        "sw": "Shule"
+      }
+    },
+    {
+      "id": "community",
+      "label": {
+        "en": "Community",
+        "sw": "Jamii"
+      }
+    },
+    {
+      "id": "hobbies",
+      "label": {
+        "en": "Free time",
+        "sw": "Muda wa mapumziko"
+      }
+    },
+    {
+      "id": "describing",
+      "label": {
+        "en": "Describing words",
+        "sw": "Maneno ya kueleza"
+      }
+    },
+    {
+      "id": "actions",
+      "label": {
+        "en": "Action words (verbs)",
+        "sw": "Maneno ya vitendo (vitenzi)"
+      }
+    },
+    {
+      "id": "nature",
+      "label": {
+        "en": "Nature and animals",
+        "sw": "Mazingira na wanyama"
+      }
+    },
+    {
+      "id": "phrases",
+      "label": {
+        "en": "Useful phrases",
+        "sw": "Misemo muhimu"
+      }
+    },
+    {
+      "id": "alphabet",
+      "label": {
+        "en": "Alphabet and sounds",
+        "sw": "Alfabeti na sauti"
+      }
+    },
+    {
+      "id": "sentences",
+      "label": {
+        "en": "Building sentences",
+        "sw": "Kujenga sentensi"
+      }
+    },
+    {
+      "id": "proverbs",
+      "label": {
+        "en": "Proverbs and sayings",
+        "sw": "Methali na misemo"
+      }
+    }
+  ],
+  "learningPaths": {
+    "school": {
+      "enabled": true,
+      "label": {
+        "en": "School (Grades 1–12)",
+        "sw": "Shule (Darasa 1–12)"
+      },
+      "educationSystem": "",
+      "curriculumName": "",
+      "curriculumVerified": false,
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gradeLabel": {
+        "en": "Grade %d",
+        "sw": "Darasa la %d"
+      },
+      "bands": [
+        {
+          "id": "g1-3",
+          "grades": [
+            1,
+            2,
+            3
+          ],
+          "label": {
+            "en": "Grades 1–3",
+            "sw": "Darasa 1–3"
+          },
+          "note": {
+            "en": "Short instructions, oral practice, pictures, simple stories, first words.",
+            "sw": "Maelekezo mafupi, mazoezi ya kuzungumza, picha, hadithi rahisi, maneno ya kwanza."
+          }
+        },
+        {
+          "id": "g4-6",
+          "grades": [
+            4,
+            5,
+            6
+          ],
+          "label": {
+            "en": "Grades 4–6",
+            "sw": "Darasa 4–6"
+          },
+          "note": {
+            "en": "Longer stories, comprehension, dialogue, sentence writing, themed vocabulary.",
+            "sw": "Hadithi ndefu zaidi, ufahamu, mazungumzo, kuandika sentensi, msamiati kwa mada."
+          }
+        },
+        {
+          "id": "g7-9",
+          "grades": [
+            7,
+            8,
+            9
+          ],
+          "label": {
+            "en": "Grades 7–9",
+            "sw": "Darasa 7–9"
+          },
+          "note": {
+            "en": "More reading and writing, discussion, grammar in context, presentations.",
+            "sw": "Kusoma na kuandika zaidi, majadiliano, sarufi katika muktadha, mawasilisho."
+          }
+        },
+        {
+          "id": "g10-12",
+          "grades": [
+            10,
+            11,
+            12
+          ],
+          "label": {
+            "en": "Grades 10–12",
+            "sw": "Darasa 10–12"
+          },
+          "note": {
+            "en": "Extended reading and writing, research, critical analysis.",
+            "sw": "Kusoma na kuandika kwa kina, utafiti, uchambuzi."
+          }
+        }
+      ],
+      "unverifiedNotice": {
+        "en": "Example outcomes—not curriculum verified. Lessons are not yet matched to any school curriculum.",
+        "sw": "Matokeo ya mfano—hayajathibitishwa na mtaala. Masomo bado hayajaoanishwa na mtaala wowote wa shule."
+      }
+    },
+    "adult": {
+      "enabled": true,
+      "label": {
+        "en": "Adult learner",
+        "sw": "Mwanafunzi mtu mzima"
+      },
+      "goals": [
+        {
+          "id": "conversation",
+          "label": {
+            "en": "Conversation",
+            "sw": "Mazungumzo"
+          },
+          "themes": [
+            "greetings",
+            "introductions",
+            "family",
+            "community",
+            "hobbies"
+          ]
+        },
+        {
+          "id": "travel",
+          "label": {
+            "en": "Travel",
+            "sw": "Usafiri"
+          },
+          "themes": [
+            "travel",
+            "places",
+            "shopping",
+            "weather",
+            "time"
+          ]
+        },
+        {
+          "id": "family",
+          "label": {
+            "en": "Family communication",
+            "sw": "Mawasiliano ya familia"
+          },
+          "themes": [
+            "family",
+            "home",
+            "food",
+            "greetings"
+          ]
+        },
+        {
+          "id": "work",
+          "label": {
+            "en": "Work",
+            "sw": "Kazi"
+          },
+          "themes": [
+            "work",
+            "shopping",
+            "numbers",
+            "time"
+          ]
+        },
+        {
+          "id": "reading",
+          "label": {
+            "en": "Reading",
+            "sw": "Kusoma"
+          },
+          "themes": []
+        },
+        {
+          "id": "culture",
+          "label": {
+            "en": "Cultural learning",
+            "sw": "Kujifunza utamaduni"
+          },
+          "themes": []
+        }
+      ]
+    },
+    "explore": {
+      "enabled": true,
+      "label": {
+        "en": "Explore at my own pace",
+        "sw": "Gundua kwa kasi yangu"
+      }
+    }
+  },
+  "weeklyGoalOptions": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "articles": [
+    {
+      "id": "a-wiki-africa",
+      "title": "Languages of Africa",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_Africa",
+      "kind": "article",
+      "languageCode": "",
+      "source": "Wikipedia",
+      "summary": "Overview of Africa's language families, the most widely spoken languages and how they are written."
+    },
+    {
+      "id": "a-wiki-swahili",
+      "title": "Swahili language",
+      "url": "https://en.wikipedia.org/wiki/Swahili_language",
+      "kind": "article",
+      "languageCode": "swh",
+      "source": "Wikipedia",
+      "summary": "History, dialects and grammar of Kiswahili, and where it is spoken."
+    },
+    {
+      "id": "a-wiki-kikuyu",
+      "title": "Kikuyu language",
+      "url": "https://en.wikipedia.org/wiki/Kikuyu_language",
+      "kind": "article",
+      "languageCode": "kik",
+      "source": "Wikipedia",
+      "summary": "Sounds, spelling and grammar of Gĩkũyũ."
+    },
+    {
+      "id": "a-wiki-amharic",
+      "title": "Amharic",
+      "url": "https://en.wikipedia.org/wiki/Amharic",
+      "kind": "article",
+      "languageCode": "amh",
+      "source": "Wikipedia",
+      "summary": "Amharic and its Ethiopic script (Fidel)."
+    },
+    {
+      "id": "a-wiki-oromo",
+      "title": "Oromo language",
+      "url": "https://en.wikipedia.org/wiki/Oromo_language",
+      "kind": "article",
+      "languageCode": "orm",
+      "source": "Wikipedia",
+      "summary": "Afaan Oromoo, its dialects and the Qubee alphabet."
+    },
+    {
+      "id": "a-wiki-zulu",
+      "title": "Zulu language",
+      "url": "https://en.wikipedia.org/wiki/Zulu_language",
+      "kind": "article",
+      "languageCode": "zul",
+      "source": "Wikipedia",
+      "summary": "isiZulu, including its click consonants."
+    },
+    {
+      "id": "a-wiki-ewe",
+      "title": "Ewe language",
+      "url": "https://en.wikipedia.org/wiki/Ewe_language",
+      "kind": "article",
+      "languageCode": "ewe",
+      "source": "Wikipedia",
+      "summary": "Ewe (Eʋegbe), spoken in Ghana, Togo and Benin."
+    },
+    {
+      "id": "a-wiki-cko",
+      "title": "Anufo language",
+      "url": "https://en.wikipedia.org/wiki/Anufo_language",
+      "kind": "article",
+      "languageCode": "cko",
+      "source": "Wikipedia",
+      "summary": "Anufo (Chakosi), spoken in northern Togo, Ghana and Benin."
+    },
+    {
+      "id": "a-wiki-bud",
+      "title": "Ntcham language",
+      "url": "https://en.wikipedia.org/wiki/Ntcham_language",
+      "kind": "article",
+      "languageCode": "bud",
+      "source": "Wikipedia",
+      "summary": "Ntcham, the language of the Bassar people of Togo and Ghana."
+    },
+    {
+      "id": "a-wiki-twi",
+      "title": "Twi",
+      "url": "https://en.wikipedia.org/wiki/Twi",
+      "kind": "article",
+      "languageCode": "twi",
+      "source": "Wikipedia",
+      "summary": "Twi, the most widely spoken form of Akan in Ghana."
+    },
+    {
+      "id": "a-wiki-mos",
+      "title": "Mossi language (Mooré)",
+      "url": "https://en.wikipedia.org/wiki/Mossi_language",
+      "kind": "article",
+      "languageCode": "mos",
+      "source": "Wikipedia",
+      "summary": "Mooré, the language of the Mossi people and the most widely spoken language of Burkina Faso."
+    },
+    {
+      "id": "a-wiki-tsn",
+      "title": "Tswana language (Setswana)",
+      "url": "https://en.wikipedia.org/wiki/Tswana_language",
+      "kind": "article",
+      "languageCode": "tsn",
+      "source": "Wikipedia",
+      "summary": "Setswana, the national language of Botswana, also spoken in South Africa."
+    },
+    {
+      "id": "a-wiki-bam",
+      "title": "Bambara language",
+      "url": "https://en.wikipedia.org/wiki/Bambara_language",
+      "kind": "article",
+      "languageCode": "bam",
+      "source": "Wikipedia",
+      "summary": "Bambara (Bamanankan), the most widely spoken language of Mali."
+    },
+    {
+      "id": "a-wiki-ary",
+      "title": "Moroccan Arabic (Darija)",
+      "url": "https://en.wikipedia.org/wiki/Moroccan_Arabic",
+      "kind": "article",
+      "languageCode": "ary",
+      "source": "Wikipedia",
+      "summary": "Darija, the everyday Arabic of Morocco."
+    },
+    {
+      "id": "a-wiki-kea",
+      "title": "Cape Verdean Creole",
+      "url": "https://en.wikipedia.org/wiki/Cape_Verdean_Creole",
+      "kind": "article",
+      "languageCode": "kea",
+      "source": "Wikipedia",
+      "summary": "Kriolu, the Portuguese-based creole of Cape Verde."
+    },
+    {
+      "id": "a-wiki-ful",
+      "title": "Fula language (Fulfulde)",
+      "url": "https://en.wikipedia.org/wiki/Fula_language",
+      "kind": "article",
+      "languageCode": "ful",
+      "source": "Wikipedia",
+      "summary": "Fulfulde/Pulaar, spoken by the Fula people across West and Central Africa."
+    },
+    {
+      "id": "a-wiki-bem",
+      "title": "Bemba language",
+      "url": "https://en.wikipedia.org/wiki/Bemba_language",
+      "kind": "article",
+      "languageCode": "bem",
+      "source": "Wikipedia",
+      "summary": "Bemba (Ichibemba), the most widely spoken language of Zambia."
+    },
+    {
+      "id": "a-wiki-pov",
+      "title": "Guinea-Bissau Creole",
+      "url": "https://en.wikipedia.org/wiki/Guinea-Bissau_Creole",
+      "kind": "article",
+      "languageCode": "pov",
+      "source": "Wikipedia",
+      "summary": "Kriol, the Portuguese-based creole and lingua franca of Guinea-Bissau."
+    },
+    {
+      "id": "a-wiki-fon",
+      "title": "Fon language",
+      "url": "https://en.wikipedia.org/wiki/Fon_language",
+      "kind": "article",
+      "languageCode": "fon",
+      "source": "Wikipedia",
+      "summary": "Fon (Fɔngbè), the main language of southern Benin."
+    },
+    {
+      "id": "a-wiki-mfq",
+      "title": "Moba language",
+      "url": "https://en.wikipedia.org/wiki/Moba_language",
+      "kind": "article",
+      "languageCode": "mfq",
+      "source": "Wikipedia",
+      "summary": "Moba (Bimoba), spoken in northern Togo and Ghana."
+    },
+    {
+      "id": "a-wiki-ife",
+      "title": "Ifè language",
+      "url": "https://en.wikipedia.org/wiki/If%C3%A8_language",
+      "kind": "article",
+      "languageCode": "ife",
+      "source": "Wikipedia",
+      "summary": "Ifè (Ana), a Yoruboid language of central Togo and Benin."
+    },
+    {
+      "id": "a-wiki-kpo",
+      "title": "Ikposo language",
+      "url": "https://en.wikipedia.org/wiki/Ikposo_language",
+      "kind": "article",
+      "languageCode": "kpo",
+      "source": "Wikipedia",
+      "summary": "Ikposso (Akposo), spoken in the plateau region of Togo."
+    },
+    {
+      "id": "a-wiki-kbp",
+      "title": "Kabiye language",
+      "url": "https://en.wikipedia.org/wiki/Kabiye_language",
+      "kind": "article",
+      "languageCode": "kbp",
+      "source": "Wikipedia",
+      "summary": "Kabiye, one of Togo's two national languages."
+    },
+    {
+      "id": "a-wiki-xon",
+      "title": "Konkomba language",
+      "url": "https://en.wikipedia.org/wiki/Konkomba_language",
+      "kind": "article",
+      "languageCode": "xon",
+      "source": "Wikipedia",
+      "summary": "Konkomba (Likpakpaln), spoken in northern Ghana and Togo."
+    },
+    {
+      "id": "a-wiki-las",
+      "title": "Lama language (Togo)",
+      "url": "https://en.wikipedia.org/wiki/Lama_language_(Togo)",
+      "kind": "article",
+      "languageCode": "las",
+      "source": "Wikipedia",
+      "summary": "Lama (Lamba), spoken in the Kara region of Togo and in Benin."
+    },
+    {
+      "id": "a-wiki-mlg",
+      "title": "Malagasy language",
+      "url": "https://en.wikipedia.org/wiki/Malagasy_language",
+      "kind": "article",
+      "languageCode": "mlg",
+      "source": "Wikipedia",
+      "summary": "Malagasy, the national language of Madagascar."
+    },
+    {
+      "id": "a-wiki-nya",
+      "title": "Chewa language (Chichewa)",
+      "url": "https://en.wikipedia.org/wiki/Chewa_language",
+      "kind": "article",
+      "languageCode": "nya",
+      "source": "Wikipedia",
+      "summary": "Chichewa, the national language of Malawi, also spoken in Zambia and Mozambique."
+    },
+    {
+      "id": "a-wiki-kua",
+      "title": "Kwanyama dialect (Oshikwanyama)",
+      "url": "https://en.wikipedia.org/wiki/Kwanyama_dialect",
+      "kind": "article",
+      "languageCode": "kua",
+      "source": "Wikipedia",
+      "summary": "Oshikwanyama, a variety of Oshiwambo spoken in northern Namibia and southern Angola."
+    },
+    {
+      "id": "a-wiki-naq",
+      "title": "Khoekhoe language",
+      "url": "https://en.wikipedia.org/wiki/Khoekhoe_language",
+      "kind": "article",
+      "languageCode": "naq",
+      "source": "Wikipedia",
+      "summary": "Khoekhoegowab (Nama/Damara), a click language of Namibia, Botswana and South Africa."
+    },
+    {
+      "id": "a-wiki-mlq",
+      "title": "Maninka language",
+      "url": "https://en.wikipedia.org/wiki/Maninka_language",
+      "kind": "article",
+      "languageCode": "mlq",
+      "source": "Wikipedia",
+      "summary": "Maninka (Malinké), a Manding language of Guinea, Mali and neighbouring countries."
+    },
+    {
+      "id": "a-wiki-men",
+      "title": "Mende language",
+      "url": "https://en.wikipedia.org/wiki/Mende_language",
+      "kind": "article",
+      "languageCode": "men",
+      "source": "Wikipedia",
+      "summary": "Mende, one of the main languages of Sierra Leone."
+    },
+    {
+      "id": "a-wiki-sot",
+      "title": "Sotho language (Sesotho)",
+      "url": "https://en.wikipedia.org/wiki/Sotho_language",
+      "kind": "article",
+      "languageCode": "sot",
+      "source": "Wikipedia",
+      "summary": "Sesotho, a national language of Lesotho and South Africa."
+    },
+    {
+      "id": "a-wiki-wol",
+      "title": "Wolof language",
+      "url": "https://en.wikipedia.org/wiki/Wolof_language",
+      "kind": "article",
+      "languageCode": "wol",
+      "source": "Wikipedia",
+      "summary": "Wolof, the most widely spoken language of Senegal, also spoken in Gambia and Mauritania."
+    },
+    {
+      "id": "a-wiki-mey",
+      "title": "Hassaniya Arabic",
+      "url": "https://en.wikipedia.org/wiki/Hassaniya_Arabic",
+      "kind": "article",
+      "languageCode": "mey",
+      "source": "Wikipedia",
+      "summary": "Hassaniya, the Arabic of Mauritania and Western Sahara."
+    },
+    {
+      "id": "a-wiki-snk",
+      "title": "Soninke language",
+      "url": "https://en.wikipedia.org/wiki/Soninke_language",
+      "kind": "article",
+      "languageCode": "snk",
+      "source": "Wikipedia",
+      "summary": "Soninke, spoken in Mali, Senegal, Mauritania and the Gambia."
+    },
+    {
+      "id": "a-wiki-hau",
+      "title": "Hausa language",
+      "url": "https://en.wikipedia.org/wiki/Hausa_language",
+      "kind": "article",
+      "languageCode": "hau",
+      "source": "Wikipedia",
+      "summary": "Hausa, the most widely spoken language of West Africa's Sahel."
+    },
+    {
+      "id": "a-wiki-dje",
+      "title": "Zarma language",
+      "url": "https://en.wikipedia.org/wiki/Zarma_language",
+      "kind": "article",
+      "languageCode": "dje",
+      "source": "Wikipedia",
+      "summary": "Zarma (Djerma), a Songhay language of western Niger."
+    },
+    {
+      "id": "a-wiki-mnk",
+      "title": "Mandinka language",
+      "url": "https://en.wikipedia.org/wiki/Mandinka_language",
+      "kind": "article",
+      "languageCode": "mnk",
+      "source": "Wikipedia",
+      "summary": "Mandinka, spoken in the Gambia, Senegal and Guinea-Bissau."
+    },
+    {
+      "id": "a-wiki-sus",
+      "title": "Susu language",
+      "url": "https://en.wikipedia.org/wiki/Susu_language",
+      "kind": "article",
+      "languageCode": "sus",
+      "source": "Wikipedia",
+      "summary": "Susu (Sosoxui), a major language of coastal Guinea and Sierra Leone."
+    },
+    {
+      "id": "a-wiki-tem",
+      "title": "Temne language",
+      "url": "https://en.wikipedia.org/wiki/Temne_language",
+      "kind": "article",
+      "languageCode": "tem",
+      "source": "Wikipedia",
+      "summary": "Temne, one of the two main languages of Sierra Leone."
+    },
+    {
+      "id": "a-wiki-ssw",
+      "title": "Swazi language (Siswati)",
+      "url": "https://en.wikipedia.org/wiki/Swazi_language",
+      "kind": "article",
+      "languageCode": "ssw",
+      "source": "Wikipedia",
+      "summary": "Siswati, the national language of Eswatini, also spoken in South Africa."
+    },
+    {
+      "id": "a-wiki-ndo",
+      "title": "Ndonga dialect (Oshindonga)",
+      "url": "https://en.wikipedia.org/wiki/Ndonga_dialect",
+      "kind": "article",
+      "languageCode": "ndo",
+      "source": "Wikipedia",
+      "summary": "Oshindonga, a variety of Oshiwambo spoken in northern Namibia."
+    },
+    {
+      "id": "a-wiki-kwn",
+      "title": "Kwangali language",
+      "url": "https://en.wikipedia.org/wiki/Kwangali_language",
+      "kind": "article",
+      "languageCode": "kwn",
+      "source": "Wikipedia",
+      "summary": "Rukwangali, a Bantu language of the Kavango region of Namibia."
+    },
+    {
+      "id": "a-wiki-jad",
+      "title": "Jahanka language",
+      "url": "https://en.wikipedia.org/wiki/Jahanka_language",
+      "kind": "article",
+      "languageCode": "jad",
+      "source": "Wikipedia",
+      "summary": "Jahanka (Jakhanke), a Manding language of the Gambia, Senegal and Guinea."
+    },
+    {
+      "id": "a-wiki-dyo",
+      "title": "Jola-Fonyi language",
+      "url": "https://en.wikipedia.org/wiki/Jola-Fonyi_language",
+      "kind": "article",
+      "languageCode": "dyo",
+      "source": "Wikipedia",
+      "summary": "Jola-Fonyi (Kujamaat), spoken in the Casamance of Senegal and in the Gambia."
+    },
+    {
+      "id": "a-wiki-shu",
+      "title": "Chadian Arabic",
+      "url": "https://en.wikipedia.org/wiki/Chadian_Arabic",
+      "kind": "article",
+      "languageCode": "shu",
+      "source": "Wikipedia",
+      "summary": "Chadian Arabic, the common language of Chad, also spoken in Cameroon and Sudan."
+    },
+    {
+      "id": "a-wiki-wni",
+      "title": "Comorian language",
+      "url": "https://en.wikipedia.org/wiki/Comorian_language",
+      "kind": "article",
+      "languageCode": "wni",
+      "source": "Wikipedia",
+      "summary": "Comorian (Shikomori), the language of the Comoros; Shinzwani is spoken on Anjouan."
+    },
+    {
+      "id": "a-wiki-kdh",
+      "title": "Tem language",
+      "url": "https://en.wikipedia.org/wiki/Tem_language",
+      "kind": "article",
+      "languageCode": "kdh",
+      "source": "Wikipedia",
+      "summary": "Tem (Kotokoli), spoken in central Togo, Benin and Ghana."
+    },
+    {
+      "id": "a-wiki-tzm",
+      "title": "Central Atlas Tamazight",
+      "url": "https://en.wikipedia.org/wiki/Central_Atlas_Tamazight",
+      "kind": "article",
+      "languageCode": "tzm",
+      "source": "Wikipedia",
+      "summary": "Central Atlas Tamazight, a Berber language of Morocco's Middle and High Atlas."
+    },
+    {
+      "id": "a-wiki-shi",
+      "title": "Shilha language (Tashelhit)",
+      "url": "https://en.wikipedia.org/wiki/Shilha_language",
+      "kind": "article",
+      "languageCode": "shi",
+      "source": "Wikipedia",
+      "summary": "Tashelhit, the Berber language of southern Morocco's Souss and Anti-Atlas."
+    }
+  ]
+}

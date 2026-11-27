@@ -1,0 +1,22 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+
+# Local machine settings
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing keys and passwords: never commit these
+keystore.properties
+*.jks
+*.keystore
+
+# Content withheld until rights are confirmed
+content-sources/withheld/

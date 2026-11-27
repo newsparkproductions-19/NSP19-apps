@@ -1,0 +1,11 @@
+<p>Lingua Roots is a free, offline app for learning African languages, built from openly available language-course material.</p>
+<ul>
+<li><b>59 languages</b> from all five regions of Africa: Kiswahili, Amharic, Luganda, Gĩkũyũ, Afaan Oromoo, Wolof, Hausa, Bambara, Ewe, isiZulu, Setswana, Tamazight and many more.</li>
+<li>Every course starts with <b>letters and sounds</b>, then short themed lessons.</li>
+<li>Swipe through the word cards, then practise: choose the meaning, match pairs and build the sentence.</li>
+<li>Lessons complete automatically when you finish practice, with a small celebration.</li>
+<li>Save words, write notes, set a daily goal and pick your own colours.</li>
+<li>Interface in English, Kiswahili, Français, Español, Português, العربية, 中文, Dansk, Svenska and Norsk.</li>
+</ul>
+<p><b>Private by design:</b> no account, no ads, no tracking and no permissions. Everything stays on your phone.</p>
+<p><b>All content is a draft.</b> Every word names the book and page it came from and is marked "Draft — not verified" until a fluent speaker reviews it. Most content comes from U.S. Peace Corps language materials believed to be in the public domain; a few sources have unconfirmed rights and are listed in CONTENT_SOURCES.md in the source code. Corrections from speakers are very welcome.</p>
