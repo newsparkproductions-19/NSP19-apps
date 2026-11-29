@@ -20,7 +20,7 @@ Repo: https://github.com/newsparkproductions-19/NSP19-apps.git
 Builds:
   - versionName: 0.0.2
     versionCode: 2
-    commit: COMMIT_HASH_OF_TAG_lugha-roots-v0.0.2
+    commit: 512b340075471202bad24e01bec8f7e0e6e0d328
     subdir: lugha-roots/app
     gradle:
       - yes
