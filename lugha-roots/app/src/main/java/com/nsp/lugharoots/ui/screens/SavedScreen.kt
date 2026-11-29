@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -33,11 +33,11 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.EmptyState
-import com.nsp.linguaroots.ui.EntryCard
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.EmptyState
+import com.nsp.lugharoots.ui.EntryCard
 import java.text.DateFormat
 import java.util.Date
 

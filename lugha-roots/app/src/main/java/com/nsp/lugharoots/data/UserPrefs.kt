@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.data
+package com.nsp.lugharoots.data
 
 import android.content.Context
 import androidx.datastore.preferences.core.booleanPreferencesKey
@@ -17,7 +17,7 @@ import kotlinx.serialization.builtins.ListSerializer
 import kotlinx.serialization.json.Json
 import java.io.IOException
 import java.time.LocalDate
-import com.nsp.linguaroots.ui.theme.UserColors
+import com.nsp.lugharoots.ui.theme.UserColors
 
 private val Context.dataStore by preferencesDataStore(name = "user_prefs")
 

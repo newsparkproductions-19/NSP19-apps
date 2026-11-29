@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.config
+package com.nsp.lugharoots.config
 
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -215,7 +215,7 @@ data class InfoTexts(
 @Serializable
 data class AppConfig(
     val configVersion: Int = 1,
-    val displayName: String = "Lingua Roots",
+    val displayName: String = "Lugha Roots",
     val shortDescription: L10n = mapOf("en" to "Short lessons in African languages, built from reviewed sources."),
     val theme: ThemeConfig = ThemeConfig(),
     val levels: List<L10n> = DefaultLevels,
@@ -241,7 +241,7 @@ data class AppConfig(
 
     /** Replaces empty or invalid values with defaults so the app never crashes on bad config. */
     fun validated(): AppConfig = copy(
-        displayName = displayName.ifBlank { "Lingua Roots" },
+        displayName = displayName.ifBlank { "Lugha Roots" },
         levels = levels.filter { it.isNotEmpty() }.ifEmpty { DefaultLevels },
         learningGoals = learningGoals.filter { it.isNotEmpty() }.ifEmpty { DefaultGoals },
         dailyGoalOptions = dailyGoalOptions.filter { it in 1..20 }.distinct().ifEmpty { listOf(1, 2, 3) },

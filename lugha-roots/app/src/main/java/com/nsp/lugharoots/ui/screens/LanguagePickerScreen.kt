@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -16,12 +16,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.material3.Text
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.config.Region
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.EmptyState
-import com.nsp.linguaroots.ui.LanguageChooser
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.config.Region
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.EmptyState
+import com.nsp.lugharoots.ui.LanguageChooser
 
 @Composable
 fun LanguagePickerScreen(regions: List<Region>, pack: ContentPack, user: UserState, onSave: (String, String?) -> Unit) {

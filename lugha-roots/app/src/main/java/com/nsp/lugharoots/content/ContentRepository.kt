@@ -1,8 +1,8 @@
-package com.nsp.linguaroots.content
+package com.nsp.lugharoots.content
 
 import android.content.Context
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.config.ConfigParser
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.config.ConfigParser
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.IOException

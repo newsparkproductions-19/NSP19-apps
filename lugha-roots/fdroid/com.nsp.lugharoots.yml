@@ -1,5 +1,3 @@
-# Metadata for F-Droid. Copy this file to metadata/com.nsp.linguaroots.yml in your fork of
-# https://gitlab.com/fdroid/fdroiddata and open a merge request (see PUBLISHING.md).
 AntiFeatures:
   NonFreeAssets:
     en-US: Some learning content comes from sources whose licence is not yet confirmed
@@ -9,25 +7,25 @@ Categories:
   - Translation & Dictionary
 License: GPL-3.0-only
 AuthorName: New Spark Productions
-WebSite: https://github.com/newsparkproductions-19/lingua-roots
-SourceCode: https://github.com/newsparkproductions-19/lingua-roots
-IssueTracker: https://github.com/newsparkproductions-19/lingua-roots/issues
-Changelog: https://github.com/newsparkproductions-19/lingua-roots/blob/HEAD/CHANGELOG.md
+WebSite: https://github.com/newsparkproductions-19/NSP19-apps/tree/HEAD/lugha-roots
+SourceCode: https://github.com/newsparkproductions-19/NSP19-apps/tree/HEAD/lugha-roots
+IssueTracker: https://github.com/newsparkproductions-19/NSP19-apps/issues
+Changelog: https://github.com/newsparkproductions-19/NSP19-apps/blob/HEAD/lugha-roots/CHANGELOG.md
 
-AutoName: Lingua Roots
+AutoName: Lugha Roots
 
 RepoType: git
-Repo: https://github.com/newsparkproductions-19/lingua-roots.git
+Repo: https://github.com/newsparkproductions-19/NSP19-apps.git
 
 Builds:
-  - versionName: 0.0.1
-    versionCode: 1
-    commit: 992e866c7e3794d2267a2b32d6c94f4743dbfb76
-    subdir: app
+  - versionName: 0.0.2
+    versionCode: 2
+    commit: COMMIT_HASH_OF_TAG_lugha-roots-v0.0.2
+    subdir: lugha-roots/app
     gradle:
       - yes
 
 AutoUpdateMode: Version
-UpdateCheckMode: Tags
-CurrentVersion: 0.0.1
-CurrentVersionCode: 1
+UpdateCheckMode: Tags ^lugha-roots-v
+CurrentVersion: 0.0.2
+CurrentVersionCode: 2

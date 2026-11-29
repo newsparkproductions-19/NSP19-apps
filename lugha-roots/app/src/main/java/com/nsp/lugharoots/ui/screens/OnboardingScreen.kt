@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -25,14 +25,14 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.config.pick
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.data.OnboardingChoices
-import com.nsp.linguaroots.ui.LanguageChooser
-import com.nsp.linguaroots.ui.SampleBanner
-import com.nsp.linguaroots.ui.uiLang
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.config.pick
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.data.OnboardingChoices
+import com.nsp.lugharoots.ui.LanguageChooser
+import com.nsp.lugharoots.ui.SampleBanner
+import com.nsp.lugharoots.ui.uiLang
 
 private const val LAST_STEP = 5
 
@@ -107,7 +107,7 @@ fun OnboardingScreen(
                 }
                 3 -> {
                     Text(stringResource(R.string.onboarding_level_title), style = MaterialTheme.typography.titleLarge)
-                    com.nsp.linguaroots.ui.Dropdown(
+                    com.nsp.lugharoots.ui.Dropdown(
                         label = stringResource(R.string.your_level),
                         options = config.levels.indices.toList(),
                         selected = level,
@@ -119,7 +119,7 @@ fun OnboardingScreen(
                 }
                 4 -> {
                     Text(stringResource(R.string.onboarding_interests_title), style = MaterialTheme.typography.titleLarge)
-                    com.nsp.linguaroots.ui.MultiDropdown(
+                    com.nsp.lugharoots.ui.MultiDropdown(
                         label = stringResource(R.string.interests),
                         options = config.themes.map { it.id },
                         selected = interests.toSet(),
@@ -164,7 +164,7 @@ fun PathPicker(
     val paths = config.learningPaths
     val ids = paths.enabledIds()
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        com.nsp.linguaroots.ui.Dropdown(
+        com.nsp.lugharoots.ui.Dropdown(
             label = stringResource(R.string.learning_path),
             options = ids,
             selected = path.takeIf { it in ids } ?: ids.last(),
@@ -173,7 +173,7 @@ fun PathPicker(
         )
         when (path) {
             "school" -> {
-                com.nsp.linguaroots.ui.Dropdown(
+                com.nsp.lugharoots.ui.Dropdown(
                     label = stringResource(R.string.grade),
                     options = paths.school.grades,
                     selected = grade,
@@ -192,7 +192,7 @@ fun PathPicker(
             }
             "adult" -> {
                 val goals = paths.adult.goals
-                com.nsp.linguaroots.ui.Dropdown(
+                com.nsp.lugharoots.ui.Dropdown(
                     label = stringResource(R.string.your_goal),
                     options = goals.map { it.id },
                     selected = adultGoal,
@@ -213,7 +213,7 @@ fun GoalPicker(config: AppConfig, period: String, amount: Int, onChange: (String
     val day = stringResource(R.string.goal_daily)
     val week = stringResource(R.string.goal_weekly)
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        com.nsp.linguaroots.ui.Dropdown(
+        com.nsp.lugharoots.ui.Dropdown(
             label = stringResource(R.string.goal_period),
             options = listOf("day", "week"),
             selected = period,
@@ -223,7 +223,7 @@ fun GoalPicker(config: AppConfig, period: String, amount: Int, onChange: (String
                 onChange(p, if (amount in list) amount else list.first())
             },
         )
-        com.nsp.linguaroots.ui.Dropdown(
+        com.nsp.lugharoots.ui.Dropdown(
             label = stringResource(R.string.goal_amount),
             options = options,
             selected = amount.takeIf { it in options } ?: options.first(),

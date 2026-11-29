@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import android.content.ActivityNotFoundException
 import android.content.Intent
@@ -10,9 +10,9 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.width
 import androidx.compose.ui.Alignment
-import com.nsp.linguaroots.ui.Avatar
-import com.nsp.linguaroots.ui.Dropdown
-import com.nsp.linguaroots.ui.theme.col
+import com.nsp.lugharoots.ui.Avatar
+import com.nsp.lugharoots.ui.Dropdown
+import com.nsp.lugharoots.ui.theme.col
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.size
@@ -25,7 +25,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
-import com.nsp.linguaroots.ui.sendEmail
+import com.nsp.lugharoots.ui.sendEmail
 import java.io.File
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -49,16 +49,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.BuildConfig
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.config.L10n
-import com.nsp.linguaroots.config.pick
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.SectionHeader
-import com.nsp.linguaroots.ui.languageLabel
-import com.nsp.linguaroots.ui.uiLang
+import com.nsp.lugharoots.BuildConfig
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.config.L10n
+import com.nsp.lugharoots.config.pick
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.SectionHeader
+import com.nsp.lugharoots.ui.languageLabel
+import com.nsp.lugharoots.ui.uiLang
 
 @Composable
 fun ProfileScreen(

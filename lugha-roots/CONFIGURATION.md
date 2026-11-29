@@ -6,8 +6,8 @@ Most changes need **no code edits**. A missing or wrong value never crashes the 
 
 | Key | Default | Notes |
 | --- | --- | --- |
-| `appName` | Lingua Roots | Name under the launcher icon |
-| `applicationId` | com.nsp.linguaroots | Changing it installs as a separate app |
+| `appName` | Lugha Roots | Name under the launcher icon |
+| `applicationId` | com.nsp.lugharoots | Changing it installs as a separate app |
 
 Launcher icon: replace `res/drawable/ic_launcher_foreground.xml` (keep the artwork inside the central 66×66 of the 108×108 canvas) and the colour in `res/values/ic_launcher_background.xml`.
 
@@ -17,7 +17,7 @@ Texts are objects keyed by interface language: `{ "en": "...", "sw": "..." }`. I
 
 | Field | Type | Default / rule |
 | --- | --- | --- |
-| `displayName` | text | "Lingua Roots"; blank → default |
+| `displayName` | text | "Lugha Roots"; blank → default |
 | `shortDescription` | localised text | shown on the welcome screen |
 | `theme.light`, `theme.dark` | colours `#RRGGBB` | invalid colour → default colour |
 | `theme.fontFamily` | `default`, `sans`, `serif` | must support your diacritics |

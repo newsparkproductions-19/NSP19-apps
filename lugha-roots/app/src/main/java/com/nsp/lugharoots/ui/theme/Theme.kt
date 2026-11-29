@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.theme
+package com.nsp.lugharoots.ui.theme
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -19,9 +19,9 @@ import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.config.DefaultDarkColors
-import com.nsp.linguaroots.config.ThemeColors
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.config.DefaultDarkColors
+import com.nsp.lugharoots.config.ThemeColors
 
 /** Colour for correct answers (configurable as theme.light.success / theme.dark.success). */
 val LocalSuccessColor = staticCompositionLocalOf { Color(0xFF2E7D32) }
@@ -88,7 +88,7 @@ private fun gradientOrSolid(style: String, a: Int, b: Int, vertical: Boolean): B
     } else SolidColor(Color(a))
 
 @Composable
-fun LinguaTheme(
+fun LughaTheme(
     config: AppConfig?,
     themeMode: String,
     colors: UserColors = UserColors(),

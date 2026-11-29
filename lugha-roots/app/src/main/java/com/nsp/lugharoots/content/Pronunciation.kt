@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.content
+package com.nsp.lugharoots.content
 
 import java.text.Normalizer
 

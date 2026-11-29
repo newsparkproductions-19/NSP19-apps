@@ -1,8 +1,7 @@
-# Build output
+# Build output (all apps)
 .gradle/
 .kotlin/
 build/
-app/build/
 *.apk
 *.aab
 
@@ -19,4 +18,4 @@ keystore.properties
 *.keystore
 
 # Content withheld until rights are confirmed
-content-sources/withheld/
+**/content-sources/withheld/

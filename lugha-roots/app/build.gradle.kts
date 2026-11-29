@@ -21,16 +21,16 @@ val keystore = Properties().apply {
 val hasReleaseKey = keystore.getProperty("storeFile")?.let { rootProject.file(it).exists() } == true
 
 android {
-    namespace = "com.nsp.linguaroots"
+    namespace = "com.nsp.lugharoots"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = branding.getProperty("applicationId", "com.nsp.linguaroots")
+        applicationId = branding.getProperty("applicationId", "com.nsp.lugharoots")
         minSdk = 29
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.0.1"
-        resValue("string", "app_name", branding.getProperty("appName", "Lingua Roots"))
+        versionCode = 2
+        versionName = "0.0.2"
+        resValue("string", "app_name", branding.getProperty("appName", "Lugha Roots"))
     }
 
     signingConfigs {

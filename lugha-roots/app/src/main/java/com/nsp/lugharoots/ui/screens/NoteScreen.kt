@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -23,8 +23,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.data.Note
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.data.Note
 import kotlinx.coroutines.delay
 import java.util.UUID
 

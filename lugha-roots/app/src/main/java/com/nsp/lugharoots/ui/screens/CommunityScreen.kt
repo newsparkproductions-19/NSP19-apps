@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -12,17 +12,17 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
-import com.nsp.linguaroots.ui.sendEmail
+import com.nsp.lugharoots.ui.sendEmail
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.config.pick
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.SectionHeader
-import com.nsp.linguaroots.ui.uiLang
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.config.pick
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.SectionHeader
+import com.nsp.lugharoots.ui.uiLang
 
 @Composable
 fun CommunityScreen(config: AppConfig, user: UserState, onFeedback: (String) -> Unit) {

@@ -1,0 +1,3 @@
+Version 0.0.2: the app is now called Lugha Roots ("lugha" means language in Kiswahili).
+• New app ID: uninstall Lingua Roots 0.0.1 before installing this version.
+• Same 59 languages, lessons and practice games.

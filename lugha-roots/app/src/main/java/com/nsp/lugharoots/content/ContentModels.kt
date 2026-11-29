@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.content
+package com.nsp.lugharoots.content
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui
+package com.nsp.lugharoots.ui
 
 import android.content.ActivityNotFoundException
 import android.content.Context
@@ -32,11 +32,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.theme.LocalSuccessColor
-import com.nsp.linguaroots.ui.theme.col
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.theme.LocalSuccessColor
+import com.nsp.lugharoots.ui.theme.col
 import java.io.File
 
 /**

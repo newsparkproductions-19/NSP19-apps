@@ -1,4 +1,4 @@
-package com.nsp.linguaroots
+package com.nsp.lugharoots
 
 import android.app.Application
 import android.graphics.Bitmap
@@ -6,14 +6,14 @@ import android.graphics.ImageDecoder
 import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.content.ContentRepository
-import com.nsp.linguaroots.data.FeedbackDraft
-import com.nsp.linguaroots.data.Note
-import com.nsp.linguaroots.data.OnboardingChoices
-import com.nsp.linguaroots.data.UserPrefs
-import com.nsp.linguaroots.data.UserState
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.content.ContentRepository
+import com.nsp.lugharoots.data.FeedbackDraft
+import com.nsp.lugharoots.data.Note
+import com.nsp.lugharoots.data.OnboardingChoices
+import com.nsp.lugharoots.data.UserPrefs
+import com.nsp.lugharoots.data.UserState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -119,7 +119,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun markOpened(lessonId: String) = viewModelScope.launch { prefs.markOpened(lessonId) }
     fun completeLesson(lessonId: String) = viewModelScope.launch { prefs.completeLesson(lessonId) }
 
-    fun saveColors(c: com.nsp.linguaroots.ui.theme.UserColors) = viewModelScope.launch { prefs.saveColors(c) }
+    fun saveColors(c: com.nsp.lugharoots.ui.theme.UserColors) = viewModelScope.launch { prefs.saveColors(c) }
     fun setAccent(accent: String, hue: Float) = viewModelScope.launch { prefs.setAccent(accent, hue) }
     fun saveNote(note: Note) = viewModelScope.launch { prefs.saveNote(note.copy(updatedAt = System.currentTimeMillis())) }
     fun deleteNote(id: String) = viewModelScope.launch { prefs.deleteNote(id) }

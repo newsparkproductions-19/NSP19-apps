@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "displayName": "Lingua Roots",
+  "displayName": "Lugha Roots",
   "shortDescription": {
     "en": "Short lessons in African languages, built from curated and reviewed sources.",
     "sw": "Masomo mafupi ya lugha za Kiafrika, yaliyotokana na vyanzo vilivyochaguliwa na kukaguliwa."
@@ -118,8 +118,8 @@
   ],
   "texts": {
     "about": {
-      "en": "[About text — to be written by the product team.] Lingua Roots helps learners study African languages through short lessons based on curated sources.",
-      "sw": "[Maandishi ya 'Kuhusu' — yataandikwa na timu.] Lingua Roots huwasaidia wanafunzi kujifunza lugha za Kiafrika kupitia masomo mafupi yanayotokana na vyanzo vilivyochaguliwa."
+      "en": "[About text — to be written by the product team.] Lugha Roots helps learners study African languages through short lessons based on curated sources.",
+      "sw": "[Maandishi ya 'Kuhusu' — yataandikwa na timu.] Lugha Roots huwasaidia wanafunzi kujifunza lugha za Kiafrika kupitia masomo mafupi yanayotokana na vyanzo vilivyochaguliwa."
     },
     "privacy": {
       "en": "[Privacy text — placeholder.] This version stores your choices, progress, saved words and feedback only on this phone. Nothing is sent anywhere. Uninstalling the app deletes this data.",

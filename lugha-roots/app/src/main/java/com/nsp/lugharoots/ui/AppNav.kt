@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui
+package com.nsp.lugharoots.ui
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -9,7 +9,7 @@ import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
-import com.nsp.linguaroots.ui.screens.SettingsScreen
+import com.nsp.lugharoots.ui.screens.SettingsScreen
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -39,8 +39,8 @@ import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.painterResource
 import androidx.core.view.WindowCompat
-import com.nsp.linguaroots.ui.theme.LocalHeaderStyle
-import com.nsp.linguaroots.ui.screens.ColoursScreen
+import com.nsp.lugharoots.ui.theme.LocalHeaderStyle
+import com.nsp.lugharoots.ui.screens.ColoursScreen
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
@@ -53,22 +53,22 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.nsp.linguaroots.AppViewModel
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.ui.screens.CommunityScreen
-import com.nsp.linguaroots.ui.screens.EditProfileScreen
-import com.nsp.linguaroots.ui.screens.ExploreScreen
-import com.nsp.linguaroots.ui.screens.FeedbackScreen
-import com.nsp.linguaroots.ui.screens.LanguagePickerScreen
-import com.nsp.linguaroots.ui.screens.LearnScreen
-import com.nsp.linguaroots.ui.screens.LessonScreen
-import com.nsp.linguaroots.ui.screens.NoteScreen
-import com.nsp.linguaroots.ui.screens.OnboardingScreen
-import com.nsp.linguaroots.ui.screens.PracticeScreen
-import com.nsp.linguaroots.ui.screens.ProfileScreen
-import com.nsp.linguaroots.ui.screens.SavedScreen
+import com.nsp.lugharoots.AppViewModel
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.ui.screens.CommunityScreen
+import com.nsp.lugharoots.ui.screens.EditProfileScreen
+import com.nsp.lugharoots.ui.screens.ExploreScreen
+import com.nsp.lugharoots.ui.screens.FeedbackScreen
+import com.nsp.lugharoots.ui.screens.LanguagePickerScreen
+import com.nsp.lugharoots.ui.screens.LearnScreen
+import com.nsp.lugharoots.ui.screens.LessonScreen
+import com.nsp.lugharoots.ui.screens.NoteScreen
+import com.nsp.lugharoots.ui.screens.OnboardingScreen
+import com.nsp.lugharoots.ui.screens.PracticeScreen
+import com.nsp.lugharoots.ui.screens.ProfileScreen
+import com.nsp.lugharoots.ui.screens.SavedScreen
 
 object Routes {
     const val ONBOARDING = "onboarding"
@@ -117,7 +117,7 @@ private fun NavHostController.goToTab(route: String) {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LinguaRootsApp(vm: AppViewModel) {
+fun LughaRootsApp(vm: AppViewModel) {
     val configState by vm.config.collectAsStateWithLifecycle()
     val packState by vm.pack.collectAsStateWithLifecycle()
     val user by vm.user.collectAsStateWithLifecycle()

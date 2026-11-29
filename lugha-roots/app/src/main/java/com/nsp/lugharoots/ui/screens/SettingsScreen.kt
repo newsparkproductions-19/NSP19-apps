@@ -1,11 +1,11 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import android.app.Activity
 import androidx.compose.foundation.layout.Row
 import androidx.compose.material3.Switch
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
-import com.nsp.linguaroots.data.UiLocale
+import com.nsp.lugharoots.data.UiLocale
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
@@ -27,14 +27,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.Dropdown
-import com.nsp.linguaroots.ui.MultiDropdown
-import com.nsp.linguaroots.ui.languageLabel
-import com.nsp.linguaroots.ui.uiLang
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.Dropdown
+import com.nsp.lugharoots.ui.MultiDropdown
+import com.nsp.lugharoots.ui.languageLabel
+import com.nsp.lugharoots.ui.uiLang
 
 /** Every customisation in one place, reached from the gear icon in the header. */
 @Composable

@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui
+package com.nsp.lugharoots.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -42,7 +42,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
+import com.nsp.lugharoots.R
 
 private fun toHsv(argb: Int): FloatArray = FloatArray(3).also { android.graphics.Color.colorToHSV(argb, it) }
 private fun fromHsv(h: Float, s: Float, v: Float): Int =

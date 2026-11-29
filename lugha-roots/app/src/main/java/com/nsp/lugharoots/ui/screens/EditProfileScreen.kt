@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -43,12 +43,12 @@ import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.Avatar
-import com.nsp.linguaroots.ui.Dropdown
-import com.nsp.linguaroots.ui.theme.col
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.Avatar
+import com.nsp.lugharoots.ui.Dropdown
+import com.nsp.lugharoots.ui.theme.col
 import java.io.File
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -165,7 +165,7 @@ fun EditProfileScreen(
                 },
             )
             if (argb != 0) {
-                com.nsp.linguaroots.ui.ColorWheel(
+                com.nsp.lugharoots.ui.ColorWheel(
                     argb = argb,
                     onChange = { argb = it },
                     saturationLabel = stringResource(R.string.saturation),

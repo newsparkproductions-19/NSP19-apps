@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "LinguaRoots"
+rootProject.name = "LughaRoots"
 include(":app")

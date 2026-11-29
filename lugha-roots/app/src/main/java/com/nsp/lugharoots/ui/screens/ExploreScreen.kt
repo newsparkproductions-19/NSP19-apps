@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import android.content.ActivityNotFoundException
 import android.content.Context
@@ -35,20 +35,20 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.config.ArticleLink
-import com.nsp.linguaroots.config.pick
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.content.Language
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.Dropdown
-import com.nsp.linguaroots.ui.EmptyState
-import com.nsp.linguaroots.ui.SampleBanner
-import com.nsp.linguaroots.ui.UnitCard
-import com.nsp.linguaroots.ui.languageLabel
-import com.nsp.linguaroots.ui.regionIndex
-import com.nsp.linguaroots.ui.uiLang
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.config.ArticleLink
+import com.nsp.lugharoots.config.pick
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.content.Language
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.Dropdown
+import com.nsp.lugharoots.ui.EmptyState
+import com.nsp.lugharoots.ui.SampleBanner
+import com.nsp.lugharoots.ui.UnitCard
+import com.nsp.lugharoots.ui.languageLabel
+import com.nsp.lugharoots.ui.regionIndex
+import com.nsp.lugharoots.ui.uiLang
 import kotlinx.coroutines.launch
 
 /** Two swipeable tabs: languages (one dropdown per African region) and articles & media links. */

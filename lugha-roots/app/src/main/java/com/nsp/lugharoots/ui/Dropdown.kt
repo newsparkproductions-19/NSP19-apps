@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui
+package com.nsp.lugharoots.ui
 
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -37,7 +37,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
+import com.nsp.lugharoots.R
 
 /**
  * One dropdown used for every choice in the app.

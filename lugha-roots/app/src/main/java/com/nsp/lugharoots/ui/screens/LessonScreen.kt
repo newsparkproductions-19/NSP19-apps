@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -38,20 +38,20 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.content.Lesson
-import com.nsp.linguaroots.content.Pronunciation
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.Celebration
-import com.nsp.linguaroots.ui.EmptyState
-import com.nsp.linguaroots.ui.EntryCard
-import com.nsp.linguaroots.ui.SampleBanner
-import com.nsp.linguaroots.ui.SectionHeader
-import com.nsp.linguaroots.ui.StatusBadge
-import com.nsp.linguaroots.ui.sourcesText
-import com.nsp.linguaroots.ui.uiLang
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.content.Lesson
+import com.nsp.lugharoots.content.Pronunciation
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.Celebration
+import com.nsp.lugharoots.ui.EmptyState
+import com.nsp.lugharoots.ui.EntryCard
+import com.nsp.lugharoots.ui.SampleBanner
+import com.nsp.lugharoots.ui.SectionHeader
+import com.nsp.lugharoots.ui.StatusBadge
+import com.nsp.lugharoots.ui.sourcesText
+import com.nsp.lugharoots.ui.uiLang
 
 /**
  * A short lesson: 1. swipe through the cards (word, how to say it, tap for the meaning), 2. practise.
@@ -72,7 +72,7 @@ fun LessonScreen(
 ) {
     val lesson = pack.lesson(lessonId)
     if (lesson == null && pack.codeForId(lessonId).let { it != null && it !in pack.loadedCodes() }) {
-        com.nsp.linguaroots.ui.LoadingScreen()
+        com.nsp.lugharoots.ui.LoadingScreen()
         return
     }
     if (lesson == null) {

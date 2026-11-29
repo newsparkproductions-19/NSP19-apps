@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -25,7 +25,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.material3.OutlinedButton
-import com.nsp.linguaroots.ui.sendEmail
+import com.nsp.lugharoots.ui.sendEmail
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -37,14 +37,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.config.pick
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.languageLabel
-import com.nsp.linguaroots.ui.Dropdown
-import com.nsp.linguaroots.ui.uiLang
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.config.pick
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.languageLabel
+import com.nsp.lugharoots.ui.Dropdown
+import com.nsp.lugharoots.ui.uiLang
 
 private const val MAX_MESSAGE = 2000
 

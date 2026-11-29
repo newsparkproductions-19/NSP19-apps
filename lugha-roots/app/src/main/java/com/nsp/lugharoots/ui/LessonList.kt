@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui
+package com.nsp.lugharoots.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -18,9 +18,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.content.CourseUnit
-import com.nsp.linguaroots.data.UserState
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.content.CourseUnit
+import com.nsp.lugharoots.data.UserState
 
 /** One unit as a card: title, progress, and its lessons when opened. Used by Learn and Explore. */
 @Composable

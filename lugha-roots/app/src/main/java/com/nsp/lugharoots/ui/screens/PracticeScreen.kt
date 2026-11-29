@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -29,12 +29,12 @@ import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.content.VocabEntry
-import com.nsp.linguaroots.ui.EmptyState
-import com.nsp.linguaroots.ui.Dropdown
-import com.nsp.linguaroots.ui.SampleBanner
-import com.nsp.linguaroots.ui.flashColor
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.content.VocabEntry
+import com.nsp.lugharoots.ui.EmptyState
+import com.nsp.lugharoots.ui.Dropdown
+import com.nsp.lugharoots.ui.SampleBanner
+import com.nsp.lugharoots.ui.flashColor
 import androidx.compose.material3.LocalContentColor
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -80,7 +80,7 @@ fun PracticeScreen(
         }
     }
     // A burst of confetti each time a round ends (skipped if the learner turned celebrations off).
-    if (party > 0) androidx.compose.runtime.key(party) { com.nsp.linguaroots.ui.Celebration(play = true, enabled = celebrate) }
+    if (party > 0) androidx.compose.runtime.key(party) { com.nsp.lugharoots.ui.Celebration(play = true, enabled = celebrate) }
     }
 }
 

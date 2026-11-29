@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -25,11 +25,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.ui.ColorSquarePicker
-import com.nsp.linguaroots.ui.ColorStrip
-import com.nsp.linguaroots.ui.Dropdown
-import com.nsp.linguaroots.ui.theme.UserColors
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.ui.ColorSquarePicker
+import com.nsp.lugharoots.ui.ColorStrip
+import com.nsp.lugharoots.ui.Dropdown
+import com.nsp.lugharoots.ui.theme.UserColors
 import kotlinx.coroutines.delay
 
 /**

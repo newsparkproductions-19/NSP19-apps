@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui
+package com.nsp.lugharoots.ui
 
 import android.provider.Settings
 import androidx.compose.animation.core.Animatable

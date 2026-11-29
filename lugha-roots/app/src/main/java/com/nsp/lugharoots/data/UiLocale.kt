@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.data
+package com.nsp.lugharoots.data
 
 import android.content.Context
 import android.content.res.Configuration

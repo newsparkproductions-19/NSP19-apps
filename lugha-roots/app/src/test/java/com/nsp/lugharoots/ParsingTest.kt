@@ -1,15 +1,15 @@
-package com.nsp.linguaroots
+package com.nsp.lugharoots
 
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.config.ConfigParser
-import com.nsp.linguaroots.config.pick
-import com.nsp.linguaroots.content.ContentParser
-import com.nsp.linguaroots.content.ContentStatus
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.config.ConfigParser
+import com.nsp.lugharoots.config.pick
+import com.nsp.lugharoots.content.ContentParser
+import com.nsp.lugharoots.content.ContentStatus
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import com.nsp.linguaroots.content.*
+import com.nsp.lugharoots.content.*
 import java.io.File
 
 class ParsingTest {
@@ -20,12 +20,12 @@ class ParsingTest {
     }
 
     @Test fun brokenConfigGivesDefaults() {
-        assertEquals("Lingua Roots", ConfigParser.parse("{ this is not json").displayName)
+        assertEquals("Lugha Roots", ConfigParser.parse("{ this is not json").displayName)
     }
 
     @Test fun invalidValuesAreReplaced() {
         val c = ConfigParser.parse("""{"displayName":"  ","dailyGoalOptions":[0,-2],"feedbackCategories":[]}""")
-        assertEquals("Lingua Roots", c.displayName)
+        assertEquals("Lugha Roots", c.displayName)
         assertEquals(listOf(1, 2, 3), c.dailyGoalOptions)
         assertTrue(c.feedbackCategories.isNotEmpty())
     }
@@ -124,7 +124,7 @@ class ParsingTest {
 
     @Test fun bundledConfigParses() {
         val c = ConfigParser.parse(File("src/main/assets/config/app_config.json").readText())
-        assertEquals("Lingua Roots", c.displayName)
+        assertEquals("Lugha Roots", c.displayName)
         assertEquals(6, c.feedbackCategories.size)
         assertEquals("nsp2019@protonmail.com", c.contactEmail)
         assertTrue(c.features.flashOnCorrect)
@@ -202,17 +202,17 @@ class ParsingTest {
 
     @Test fun syllablesFollowTheSourceRules() {
         // Kiswahili: open syllables, stress on the second-last syllable, initial m before a consonant is a syllable.
-        assertEquals("ha·BA·ri", com.nsp.linguaroots.content.Pronunciation.syllabify("habari", true, true, "swh"))
-        assertEquals("m·TO·to", com.nsp.linguaroots.content.Pronunciation.syllabify("mtoto", true, true, "swh"))
-        assertEquals("gĩ·kũ·yũ", com.nsp.linguaroots.content.Pronunciation.syllabify("gĩkũyũ", true, false, "kik"))
+        assertEquals("ha·BA·ri", com.nsp.lugharoots.content.Pronunciation.syllabify("habari", true, true, "swh"))
+        assertEquals("m·TO·to", com.nsp.lugharoots.content.Pronunciation.syllabify("mtoto", true, true, "swh"))
+        assertEquals("gĩ·kũ·yũ", com.nsp.lugharoots.content.Pronunciation.syllabify("gĩkũyũ", true, false, "kik"))
         // Oromo: a doubled consonant is split between syllables.
-        assertEquals("sod·daa", com.nsp.linguaroots.content.Pronunciation.syllabify("soddaa", false, false, "orm"))
+        assertEquals("sod·daa", com.nsp.lugharoots.content.Pronunciation.syllabify("soddaa", false, false, "orm"))
         // A digraph is never split: nyi·thin·do, not nyit·hin·do.
-        assertEquals("nyi·thin·do", com.nsp.linguaroots.content.Pronunciation.syllabify("nyithindo", false, false, "luo"))
+        assertEquals("nyi·thin·do", com.nsp.lugharoots.content.Pronunciation.syllabify("nyithindo", false, false, "luo"))
     }
 
     @Test fun ethiopicIsRomanisedLikeTheManual() {
-        val p = com.nsp.linguaroots.content.Pronunciation
+        val p = com.nsp.lugharoots.content.Pronunciation
         assertEquals("sälam", p.romanizeEthiopic("ሰላም"))
         assertEquals("agäre", p.romanizeEthiopic("አገሬ"))
         assertEquals("näw", p.romanizeEthiopic("ነው"))
@@ -223,7 +223,7 @@ class ParsingTest {
         val pack = bundledPack()
         pack.allLessons().take(400).forEach { l ->
             val lang = pack.languageOfLesson(l.id)
-            l.entries.forEach { com.nsp.linguaroots.content.Pronunciation.guide(lang, it) }
+            l.entries.forEach { com.nsp.lugharoots.content.Pronunciation.guide(lang, it) }
         }
     }
 

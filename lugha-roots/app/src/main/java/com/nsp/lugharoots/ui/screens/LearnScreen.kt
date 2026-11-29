@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui.screens
+package com.nsp.lugharoots.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -34,18 +34,18 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.config.AppConfig
-import com.nsp.linguaroots.config.pick
-import com.nsp.linguaroots.content.ContentPack
-import com.nsp.linguaroots.content.Lesson
-import com.nsp.linguaroots.data.UserState
-import com.nsp.linguaroots.ui.EmptyState
-import com.nsp.linguaroots.ui.SampleBanner
-import com.nsp.linguaroots.ui.SectionHeader
-import com.nsp.linguaroots.ui.UnitCard
-import com.nsp.linguaroots.ui.languageLabel
-import com.nsp.linguaroots.ui.uiLang
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.config.AppConfig
+import com.nsp.lugharoots.config.pick
+import com.nsp.lugharoots.content.ContentPack
+import com.nsp.lugharoots.content.Lesson
+import com.nsp.lugharoots.data.UserState
+import com.nsp.lugharoots.ui.EmptyState
+import com.nsp.lugharoots.ui.SampleBanner
+import com.nsp.lugharoots.ui.SectionHeader
+import com.nsp.lugharoots.ui.UnitCard
+import com.nsp.lugharoots.ui.languageLabel
+import com.nsp.lugharoots.ui.uiLang
 
 /**
  * Learn home, kept short: one card with the language, the goal and a big "Continue" button,
@@ -73,7 +73,7 @@ fun LearnScreen(
         return
     }
     if (language.code !in pack.loadedCodes()) {
-        com.nsp.linguaroots.ui.LoadingScreen()
+        com.nsp.lugharoots.ui.LoadingScreen()
         return
     }
     val paths = config.learningPaths
@@ -227,6 +227,6 @@ fun LearnScreen(
             }
         }
     }
-    if (cheerNow) com.nsp.linguaroots.ui.Celebration(play = true, enabled = user.celebrate)
+    if (cheerNow) com.nsp.lugharoots.ui.Celebration(play = true, enabled = user.celebrate)
     }
 }

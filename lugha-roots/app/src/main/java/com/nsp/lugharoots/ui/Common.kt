@@ -1,4 +1,4 @@
-package com.nsp.linguaroots.ui
+package com.nsp.lugharoots.ui
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -38,14 +38,14 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.nsp.linguaroots.R
-import com.nsp.linguaroots.content.ContentStatus
-import com.nsp.linguaroots.content.Language
-import com.nsp.linguaroots.config.Region
-import com.nsp.linguaroots.config.pick
-import com.nsp.linguaroots.content.Lesson
-import com.nsp.linguaroots.content.SourceRef
-import com.nsp.linguaroots.content.VocabEntry
+import com.nsp.lugharoots.R
+import com.nsp.lugharoots.content.ContentStatus
+import com.nsp.lugharoots.content.Language
+import com.nsp.lugharoots.config.Region
+import com.nsp.lugharoots.config.pick
+import com.nsp.lugharoots.content.Lesson
+import com.nsp.lugharoots.content.SourceRef
+import com.nsp.lugharoots.content.VocabEntry
 
 /** Current interface language code, e.g. "en" or "sw". */
 @Composable

@@ -1,4 +1,6 @@
-# Lingua Roots
+# Lugha Roots
+
+*Lugha* means "language" in Kiswahili. This app was called Lingua Roots up to version 0.0.1.
 
 **Learn African languages offline.** A free, open-source Android app with short lessons in 59 African languages, built from openly available language-course material.
 
@@ -26,7 +28,7 @@ Where the source is in French (Fon), the English is our translation and each wor
 ## Download
 
 - **F-Droid:** coming soon.
-- **GitHub:** see [Releases](https://github.com/newsparkproductions-19/lingua-roots/releases).
+- **GitHub:** see [Releases](https://github.com/newsparkproductions-19/NSP19-apps/releases). Lugha Roots releases are named `Lugha Roots x.y.z`).
 
 ## Build from source
 
@@ -49,7 +51,7 @@ On Linux or macOS use `./gradlew` instead. The release APK is in `app/build/outp
 
 | What | Where |
 |---|---|
-| App code (Kotlin, Jetpack Compose) | `app/src/main/java/com/nsp/linguaroots/` |
+| App code (Kotlin, Jetpack Compose) | `app/src/main/java/com/nsp/lugharoots/` |
 | Language index | `app/src/main/assets/content/content_pack.json` |
 | One course file per language | `app/src/main/assets/content/courses/<code>.json` |
 | Settings, themes, regions, article links | `app/src/main/assets/config/app_config.json` |
@@ -65,6 +67,6 @@ On Linux or macOS use `./gradlew` instead. The release APK is in `app/build/outp
 
 ## Licence
 
-The code is licensed under the **GNU General Public License v3.0**; see [LICENSE](LICENSE).
+The code is licensed under the **GNU General Public License v3.0**; see [LICENSE](../LICENSE).
 
 The learning content comes from the sources listed in [CONTENT_SOURCES.md](CONTENT_SOURCES.md). Most are U.S. Peace Corps materials believed to be in the public domain. A few sources have unconfirmed rights and are flagged there. Parts of the Afaan Oromoo course come from Wikipedia under CC BY-SA.
