@@ -13,15 +13,22 @@ More apps will be added here.
 
 Every app's APK is attached to its release on the [Releases page](https://github.com/newsparkproductions-19/NSP19-apps/releases). Releases are named after the app (for example "Lugha Roots 0.0.2") and tagged with the folder name (for example `lugha-roots-v0.0.2`).
 
-To get updates automatically with [Obtainium](https://github.com/ImranR98/Obtainium), add this repository's address and filter release titles by the app's name, such as `^Lugha Roots`.
+To get updates automatically with [Obtainium](https://github.com/ImranR98/Obtainium), add this repository's address, then set two filters for the app you want:
+
+| App | Filter release titles | Filter APKs |
+|---|---|---|
+| KATHOLIKI | `^KATHOLIKI` | `KATHOLIKI.*\.apk` |
+| Lugha Roots | `^Lugha Roots` | `LughaRoots.*\.apk` |
+
+Step-by-step instructions are in each app's README.
 
 ## Repository layout
 
 ```
 NSP19-apps/
-├── LICENSE          GPL-3.0, for every app unless its folder says otherwise
+├── LICENSE          GPL-3.0, for every app unless its folder says otherwise (KATHOLIKI is public domain)
 ├── README.md        this page
-├── katholiki/       KATHOLIKI (Android, plain Kotlin, no libraries)
+├── katholiki/       KATHOLIKI (Android, plain Kotlin)
 └── lugha-roots/     Lugha Roots (Android, Kotlin + Jetpack Compose)
 ```
 
@@ -33,4 +40,4 @@ Questions, bug reports and corrections are welcome in [Issues](https://github.co
 
 ## Licence
 
-[GPL-3.0](LICENSE). Each app's content sources and their licences are listed in that app's folder.
+[GPL-3.0](LICENSE), except KATHOLIKI, which is public domain ([The Unlicense](katholiki/LICENSE)). Each app's content sources and their licences are listed in that app's folder.

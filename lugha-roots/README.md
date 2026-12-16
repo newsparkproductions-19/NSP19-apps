@@ -28,7 +28,19 @@ Where the source is in French (Fon), the English is our translation and each wor
 ## Download
 
 - **F-Droid:** coming soon.
-- **GitHub:** see [Releases](https://github.com/newsparkproductions-19/NSP19-apps/releases). Lugha Roots releases are named `Lugha Roots x.y.z`).
+- **GitHub:** see [Releases](https://github.com/newsparkproductions-19/NSP19-apps/releases). Lugha Roots releases are named `Lugha Roots x.y.z`.
+
+### Get updates automatically with Obtainium
+
+[Obtainium](https://github.com/ImranR98/Obtainium) is a free, open-source app installer that installs apps straight from their GitHub releases and tells you when a new version is out. This repository holds more than one app, so add two filters:
+
+1. Install Obtainium from its [releases page](https://github.com/ImranR98/Obtainium/releases) (or from F-Droid or IzzyOnDroid).
+2. In Obtainium tap **Add App** and paste: `https://github.com/newsparkproductions-19/NSP19-apps`
+3. Under **Filter release titles by regular expression** enter: `^Lugha Roots`
+4. Under **Filter APKs by regular expression** enter: `LughaRoots.*\.apk`
+5. Tap **Add**, then **Install**. Future versions of Lugha Roots will show up in Obtainium as updates.
+
+The app is signed with the same release key every time, so updates install over the old version and keep your data.
 
 ## Build from source
 

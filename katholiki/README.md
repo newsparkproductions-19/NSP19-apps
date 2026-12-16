@@ -28,6 +28,22 @@ A small, private Catholic faith companion for Android 5.0 and newer. Free, open 
 - **Appearance**: light, sepia, dark, black and grey (e-ink) themes, six accent colours including the liturgical season, four fonts, text size and line spacing.
 - **Support**: write to nsp2019@protonmail.com from inside the app.
 
+## Download
+
+- **GitHub:** the APK is attached to each KATHOLIKI release on the [Releases page](https://github.com/newsparkproductions-19/NSP19-apps/releases?q=KATHOLIKI). Latest: [KATHOLIKI 0.1.0](https://github.com/newsparkproductions-19/NSP19-apps/releases/tag/katholiki-v0.1.0).
+
+### Get updates automatically with Obtainium
+
+[Obtainium](https://github.com/ImranR98/Obtainium) is a free, open-source app installer that installs apps straight from their GitHub releases and tells you when a new version is out. This repository holds more than one app, so add two filters:
+
+1. Install Obtainium from its [releases page](https://github.com/ImranR98/Obtainium/releases) (or from F-Droid or IzzyOnDroid).
+2. In Obtainium tap **Add App** and paste: `https://github.com/newsparkproductions-19/NSP19-apps`
+3. Under **Filter release titles by regular expression** enter: `^KATHOLIKI`
+4. Under **Filter APKs by regular expression** enter: `KATHOLIKI.*\.apk`
+5. Tap **Add**, then **Install**. Future versions of KATHOLIKI will show up in Obtainium as updates.
+
+The app is signed with the same release key every time, so updates install over the old version and keep your data.
+
 ## Build
 
 Requirements: JDK 17 and the Android SDK (platform 35). From this folder:
