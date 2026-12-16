@@ -1,0 +1,31 @@
+Categories:
+  - Reading
+  - Science & Education
+License: Unlicense
+AntiFeatures:
+  NonFreeNet:
+    en-US: Optional downloads and daily readings use escriva.org, catholic-daily-reflections.com and bible.usccb.org, whose texts are not free.
+AuthorName: New Spark Productions
+AuthorEmail: nsp2019@protonmail.com
+WebSite: https://github.com/newsparkproductions-19/NSP19-apps/tree/HEAD/katholiki
+SourceCode: https://github.com/newsparkproductions-19/NSP19-apps/tree/HEAD/katholiki
+IssueTracker: https://github.com/newsparkproductions-19/NSP19-apps/issues
+Changelog: https://github.com/newsparkproductions-19/NSP19-apps/blob/HEAD/katholiki/CHANGELOG.md
+
+AutoName: KATHOLIKI
+
+RepoType: git
+Repo: https://github.com/newsparkproductions-19/NSP19-apps.git
+
+Builds:
+  - versionName: 0.1.0
+    versionCode: 1
+    commit: katholiki-v0.1.0
+    subdir: katholiki/app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^katholiki-v
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1

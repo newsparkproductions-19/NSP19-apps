@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Katholiki" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#1F4E8C</item>
+        <item name="android:colorPrimaryDark">#163A69</item>
+        <item name="android:colorAccent">#1F4E8C</item>
+        <item name="android:windowBackground">#FAF8F3</item>
+    </style>
+    <style name="Theme.Disguise.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#202124</item>
+        <item name="android:colorAccent">#8AB4F8</item>
+    </style>
+    <style name="Theme.Disguise.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFFCEB</item>
+        <item name="android:colorAccent">#8A6D1F</item>
+    </style>
+</resources>

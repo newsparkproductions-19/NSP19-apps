@@ -5,6 +5,7 @@ Free and open-source apps by **New Spark Productions** (NSP19). Each app lives i
 | App | What it does | Folder | Latest release |
 |---|---|---|---|
 | **Lugha Roots** | Learn African languages offline: 59 languages, short lessons, no tracking. Android 10+. | [`lugha-roots`](lugha-roots) | [Releases](https://github.com/newsparkproductions-19/NSP19-apps/releases?q=Lugha+Roots) |
+| **KATHOLIKI** | Private Catholic companion: Bible with Catholic commentaries, reading plans, Digital Rosary, prayers, fasting and diet planners, calculator/notepad disguise. Android 5.0+. | [`katholiki`](katholiki) | [Releases](https://github.com/newsparkproductions-19/NSP19-apps/releases?q=KATHOLIKI) |
 
 More apps will be added here.
 
@@ -20,6 +21,7 @@ To get updates automatically with [Obtainium](https://github.com/ImranR98/Obtain
 NSP19-apps/
 ├── LICENSE          GPL-3.0, for every app unless its folder says otherwise
 ├── README.md        this page
+├── katholiki/       KATHOLIKI (Android, plain Kotlin, no libraries)
 └── lugha-roots/     Lugha Roots (Android, Kotlin + Jetpack Compose)
 ```
 

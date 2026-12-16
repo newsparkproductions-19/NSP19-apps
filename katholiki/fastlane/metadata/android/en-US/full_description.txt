@@ -1,0 +1,43 @@
+KATHOLIKI is a small, private companion for Catholic prayer and Scripture. It works offline, has no ads and no tracking, goes online only when you download a Bible, and runs on Android 5.0 and newer.
+
+<b>Daily readings</b>
+• The Mass readings of every day (USCCB calendar) in your chosen Bible
+• The daily Gospel reflection
+
+<b>Books</b>
+• The Imitation of Christ, the Spiritual Exercises and the Catechism of St Pius X included, a portion for each day
+• The Way and classic Catholic books as free downloads
+
+<b>Bible</b>
+• King James Version with the Apocrypha (80 books), Berean Standard Bible, and JPS Tanakh 1917 / Weymouth New Testament
+• Download Bibles in 12 languages, or any of about 1,300 translations from eBible.org
+• Book outlines with section headings for every Bible
+• Haydock Catholic Bible Commentary (1859) and the Catena Aurea of St Thomas Aquinas
+• Words of Jesus in red, search, adjustable fonts and themes
+
+<b>Reading plans</b>
+• Any length, any start date, rest days and easy catch-up
+• Read side by side: split your reading into 2–10 parallel tracks
+• Plans for the Bible, a Psalm or Proverb a day, Catechism paragraphs, or your own books
+
+<b>Prayer</b>
+• Digital Rosary with a tappable bead ring and Scripture for each mystery
+• Traditional prayers and litanies, plus your own prayers
+• Reminders for the Angelus, Rosary, night prayer and the verse of the day
+
+<b>Fasting and food</b>
+• Fasting timetables: Lent, Fridays, Wednesday and Friday, Ember Days, Advent, Daniel, Esther, Nineveh, 40 days and your own
+• Biblical diet planner with menus that respect fast days, and a shopping list
+
+<b>Your own books</b>
+• Add EPUB, PDF, DOCX, ODT, MOBI (no DRM), TXT, HTML, and Bibles in USFM, OSIS or Zefania
+• Use them in reading plans
+
+<b>Calendar</b>
+• Export plans, fast days and reminders as .ics files for any calendar app
+
+<b>Privacy</b>
+• Disguise the app as a working calculator or notepad that opens only with your passcode
+• Screenshots blocked and neutral notifications when disguised
+
+Bundled texts are in the public domain. The app itself is public domain (The Unlicense). Contact: nsp2019@protonmail.com
